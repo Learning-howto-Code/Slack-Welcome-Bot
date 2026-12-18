@@ -20,3 +20,5 @@ This is what it sounds like: a Slack bot to welcome people (and other bots) to a
 ### Demo
 
 Try it out yourself! Join [#Jake-exploded](https://hackclub.enterprise.slack.com/archives/C0AR1TXP1AM), and you'll see it in action!
+
+### Proof!
